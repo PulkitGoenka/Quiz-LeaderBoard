@@ -238,6 +238,6 @@ After all polls:
 
 ## 👤 Author
 
-- **Name:** Your Name
-- **Reg No:** Your Registration Number
-- **Institution:** SRM Institute
+- Name:Pulkit Goenka
+- Reg No:RA2311003030203
+- Institution: SRM IST
